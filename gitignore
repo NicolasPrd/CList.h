@@ -1,0 +1,20 @@
+# Executáveis gerados ao testar a biblioteca
+*.exe
+*.out
+*.a
+programa
+a.out
+
+# Arquivos objeto: ignora todos, MENOS o CList.o, que faz parte da biblioteca
+*.o
+!CList.o
+
+# Arquivos temporários de editor e sistema
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Saída local do Doxygen (o PDF final é versionado separadamente)
+docs/
