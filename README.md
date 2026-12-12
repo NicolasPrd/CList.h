@@ -41,12 +41,10 @@ Cada função existe nas duas versões: a de inteiros (ex.: `list_insert`) e a d
 ```c
 #include <stdio.h>
 #include <stdlib.h>
-#include <time.h>
 #include "CList.h"
 
 int main(void)
 {
-   srand(time(NULL));
 
    struct list numeros = {NULL, 0};   // lista vazia
    list_insert(&numeros, 30);
@@ -112,7 +110,6 @@ Parâmetros, retornos e exemplos de cada função estão em [`CList_documentacao
 
 - Os índices das funções por posição começam em `0`. Posições inexistentes não alteram a lista.
 - `list_insert_i` **substitui** o elemento da posição; não insere deslocando os demais.
-- As funções de sorteio (`list_randomize`, `list_fill`, `list_shuffle`, `list_random_element`) usam `rand()`. Chame `srand(time(NULL))` no seu programa para obter resultados diferentes a cada execução.
 - `list_copy` e `list_concat` devolvem listas alocadas dinamicamente: libere com `list_delete` e depois `free()`.
 - `list_copy` retorna `NULL` se a lista original estiver vazia.
 
